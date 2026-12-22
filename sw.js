@@ -1,6 +1,6 @@
 /* Stemtrainer service worker: werkt offline na het eerste bezoek.
    Verhoog VERSION bij elke nieuwe versie, dan halen telefoons de update op. */
-const VERSION = 'stemtrainer-v5';
+const VERSION = 'stemtrainer-v6';
 const SHELL = [
   './',
   './index.html',
